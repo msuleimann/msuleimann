@@ -1,32 +1,29 @@
-## Hi, I'm Ata Suleiman 👋
+## Ata Suleiman
 
-Computer Science student (**B.Sc. Applied Computer Science / Praktische Informatik**) at **htw saar** in Saarbrücken, Germany.
-I build full-stack web applications – from the database through the backend to the user interface.
+Computer science student (B.Sc. Praktische Informatik) at htw saar in Saarbrücken. I build full-stack web applications in Java/Spring Boot and TypeScript, from the database schema to the interface people use.
 
-🔍 **Currently looking for:** an internship (Praxisphase) with a subsequent bachelor thesis in software development.
+I'm looking for an internship (Praxisphase) followed by a bachelor thesis in software development.
 
-### 🛠️ Tech stack
+### Projects
 
-| Area | Technologies |
-|------|--------------|
-| **Backend** | Java, Spring Boot, Spring Data JPA, Spring Security, REST, WebSocket, NestJS |
-| **Frontend** | HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Tailwind CSS |
-| **Databases** | PostgreSQL, SQL, Prisma, H2, Redis |
-| **Tools** | Maven, JUnit, Git, Docker, Linux |
+**[Makaan24](https://github.com/msuleimann/makaan24)** — real-estate listings for Syria and Germany in Arabic, German and English, as a website, PWA and Android/iOS app. Server-rendered search by country and district, map view, moderation with an audit log, two-factor login for staff, and CI with tests, secret scan and container scan.
+Next.js 15 · React 19 · NestJS 11 · Prisma · PostgreSQL · Capacitor · Docker
 
-### 📂 Featured projects
+**[Ultimate Tic-Tac-Toe](https://github.com/msuleimann/ultimate-tic-tac-toe)** — multiplayer game server for two players on separate instances, with moves synchronised over WebSocket. Team project (Distributed Systems); I wrote the model, DTO and repository layer and the service unit tests.
+Java 21 · Spring Boot 3 · WebSocket · PostgreSQL · Redis · JUnit
 
-| Project | Description | Stack |
-|---------|-------------|-------|
-| [**Makaan24**](https://github.com/msuleimann/makaan24) | Full-stack real-estate platform: search and filters, property pages, JWT login, user dashboard, Swagger-documented REST API | Next.js · React · TypeScript · Tailwind · NestJS · Prisma · PostgreSQL · Docker |
-| [**Ultimate Tic-Tac-Toe**](https://github.com/msuleimann/ultimate-tic-tac-toe) | Distributed multiplayer game server with real-time moves over WebSocket, invitations and statistics (team project, Distributed Systems) | Java 21 · Spring Boot 3 · WebSocket · PostgreSQL · Redis · JUnit |
-| [**LeihTools**](https://github.com/msuleimann/leihtools) | Tool rental platform with users, tools, bookings, payments and reviews; layered architecture, CLI and REST controllers, containerized | Java 17 · Spring Boot 3 · JPA · Spring Security · Docker |
-| [**Studentenhilfe Saar**](https://github.com/msuleimann/studentenhilfe-saar) | Responsive learning platform for new students at htw saar (team project) | HTML5 · CSS3 · JavaScript |
+**[LeihTools](https://github.com/msuleimann/leihtools)** — tool-sharing app with availability checks, a booking lifecycle and an admin area, run as an interactive command-line program.
+Java 17 · Spring Boot 3 · Spring Data JPA · Spring Security · H2 · Docker
 
-### 🌍 Languages
+**[Studentenhilfe Saar](https://github.com/msuleimann/studentenhilfe-saar)** — responsive course guide for new students at htw saar. Team project; I led the project and built the frontend. [Live demo](https://msuleimann.github.io/studentenhilfe-saar/)
+HTML · CSS · JavaScript
 
-German (C1, DSH-2) · Arabic & Kurdish (native) · English (basic)
+### Tools I use
 
-### 📫 Contact
+Java, Spring Boot, Spring Data JPA, Spring Security, TypeScript, React, Next.js, NestJS, PostgreSQL, Prisma, Redis, Docker, Maven, JUnit, Jest, Playwright, GitHub Actions, Linux
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ata%20Suleiman-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ata-suleimann/)
+### Languages
+
+German (C1, DSH-2) · Arabic and Kurdish (native) · English (basic)
+
+[LinkedIn](https://www.linkedin.com/in/ata-suleimann/)
